@@ -36,6 +36,16 @@
     <dependency.mockito.revision>1.8.4</dependency.mockito.revision>
     <pdi.version>10.1.0.0-SNAPSHOT</pdi.version>
   </properties>
+  <dependencyManagement>
+    <dependencies>
+      <!-- jface declares org.eclipse.swt [3.111.0,4.0.0); newer SWT releases are Java 21 class files. Pin a Java 17 compatible one. -->
+      <dependency>
+        <groupId>org.eclipse.platform</groupId>
+        <artifactId>org.eclipse.swt</artifactId>
+        <version>3.132.0</version>
+      </dependency>
+    </dependencies>
+  </dependencyManagement>
   <dependencies>
     <dependency>
       <groupId>pentaho-kettle</groupId>
